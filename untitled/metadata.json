@@ -1,0 +1,6 @@
+{
+  "name": "BatiManager",
+  "description": "Logiciel SaaS moderne de gestion de chantiers de BTP, suivi des travaux, dépenses et personnel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
